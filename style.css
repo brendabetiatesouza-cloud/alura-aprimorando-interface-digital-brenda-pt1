@@ -1,4 +1,7 @@
-header{
+ body{
+    max-widht: 100vw;
+ }
+ header{
     background-color: blueviolet;
     color:azure;
     text-align: center;
@@ -10,9 +13,19 @@ main{
     color:black;
     margin: 0 auto;
     padding: 16px;
+    display: flex;
 }
 article{
     display:flex; 
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    border: 1px solid black;
+    margin: 16px;
+    gap: 16px;
+    padding: 16px;
+    flex: 1 1 25%;
 }
 img{
     width: 80px;
